@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.log
+
+# Environments
+venv/
+.env
+.env.*
+
+# Streamlit & cache
+.streamlit/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+
+# Project-specific
+backend/__pycache__/
+frontend/__pycache__/
